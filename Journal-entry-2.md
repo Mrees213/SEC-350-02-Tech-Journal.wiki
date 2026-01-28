@@ -251,6 +251,7 @@ This forwards authentication-related firewall and login events to Log01.
 ---
 
 ### ✅ **Outcome**
+<img width="1536" height="1024" alt="bcf38366-4be4-49b5-8b5b-91b5c4319d32" src="https://github.com/user-attachments/assets/2af8d49d-e34a-4cc3-b5a7-eb65025acc16" />
 
 Centralized logging, secure authentication, and accurate timestamps were successfully implemented across Xubuntu, Rocky Linux, and VyOS systems, meeting all lab objectives.
 
