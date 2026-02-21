@@ -1,4 +1,6 @@
 
+<img width="1536" height="1024" alt="ChatGPT Image Feb 20, 2026, 08_59_18 PM" src="https://github.com/user-attachments/assets/10289dba-c4bf-4633-8de4-fefc994cf78b" />
+
 ---
 
 # Deliverable 7 – Export VyOS Configurations (fw01 & fw-mgmt)
